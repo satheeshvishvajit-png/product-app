@@ -1,0 +1,138 @@
+.input-area {
+  padding: 12px 16px 16px;
+  background: #0a0a0a;
+}
+
+.input-wrapper {
+  max-width: 680px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.input-box {
+  background: #111;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 16px;
+  padding: 12px 16px;
+  transition: border 0.2s;
+}
+
+.input-box:focus-within {
+  border-color: rgba(255,255,255,0.15);
+}
+
+.input-field-wrap {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.input-add-btn {
+  color: rgba(255,255,255,0.3);
+  font-size: 1.3rem;
+  cursor: pointer;
+  padding: 2px 4px;
+  border-radius: 6px;
+  transition: all 0.2s;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.input-add-btn:hover {
+  background: rgba(255,255,255,0.06);
+  color: #fff;
+}
+
+.main-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: #ececec;
+  font-size: 0.95rem;
+  font-family: 'Inter', sans-serif;
+  outline: none;
+  resize: none;
+  line-height: 1.6;
+  min-height: 28px;
+}
+
+.main-input::placeholder { color: rgba(255,255,255,0.2); }
+.main-input:disabled { opacity: 0.5; }
+.main-input.textarea { padding-top: 2px; }
+
+.input-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.input-tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: rgba(255,255,255,0.35);
+  font-size: 0.8rem;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: all 0.2s;
+}
+
+.back-btn:hover {
+  background: rgba(255,255,255,0.06);
+  color: #fff;
+}
+
+.step-indicator {
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.25);
+}
+
+.send-btn {
+  width: 34px;
+  height: 34px;
+  background: rgba(255,255,255,0.9);
+  border: none;
+  border-radius: 8px;
+  color: #000;
+  font-size: 0.85rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.send-btn:hover { background: #fff; }
+.send-btn:disabled {
+  opacity: 0.2;
+  cursor: not-allowed;
+}
+
+.spinner {
+  width: 14px;
+  height: 14px;
+  border: 2px solid rgba(0,0,0,0.2);
+  border-top-color: #000;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.disclaimer {
+  text-align: center;
+  font-size: 0.72rem;
+  color: rgba(255,255,255,0.15);
+}
